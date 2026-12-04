@@ -1,0 +1,139 @@
+@layer base {
+  :root {
+    color-scheme: dark;
+    font-family: var(--font-body);
+    color: var(--color-ink);
+    background: var(--color-paper);
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 0;
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--font-body);
+  }
+
+  a,
+  button {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  ::selection {
+    color: var(--color-ink);
+    background: var(--color-sun);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-race);
+    outline-offset: 4px;
+  }
+}
+
+@utility section-gutter {
+  padding-inline: max(clamp(1.5rem, 8vw, 8rem), calc((100% - 80rem) / 2));
+}
+
+.toy-car__body {
+  position: absolute;
+  right: 2%;
+  bottom: 1.2rem;
+  left: 2%;
+  height: 3.1rem;
+  border: 1px solid rgb(255 255 255 / 35%);
+  border-radius: 52% 38% 20% 23% / 48% 45% 35% 35%;
+  background: linear-gradient(170deg, #ff8666 0%, #e9533d 35%, #a72c28 100%);
+  box-shadow: inset 0 3px 4px rgb(255 255 255 / 48%), inset 0 -7px 12px rgb(83 17 22 / 38%);
+}
+
+.toy-car__body::before {
+  position: absolute;
+  top: -.65rem;
+  left: 25%;
+  width: 48%;
+  height: 1.65rem;
+  border: 1px solid rgb(255 255 255 / 24%);
+  border-radius: 70% 55% 5% 5%;
+  background: linear-gradient(135deg, #c7d6d0, #536a70 70%);
+  clip-path: polygon(14% 0, 80% 0, 100% 100%, 0 100%);
+  content: "";
+}
+
+.toy-car__window {
+  position: absolute;
+  z-index: 1;
+  top: 2rem;
+  left: 6.3rem;
+  width: 5.5rem;
+  height: 1rem;
+  border-left: 1px solid rgb(255 255 255 / 45%);
+  transform: skew(28deg);
+}
+
+.toy-car__stripe {
+  position: absolute;
+  z-index: 1;
+  top: 4rem;
+  left: 3rem;
+  width: 7.4rem;
+  height: .19rem;
+  border-radius: 1rem;
+  background: var(--color-sun);
+  transform: rotate(-2deg);
+}
+
+.toy-car__wheel {
+  z-index: 2;
+  border: .35rem solid #182126;
+  border-radius: 50%;
+  background: radial-gradient(circle, #c6c6b6 0 20%, #666d6b 22% 39%, #222b30 42%);
+  box-shadow: 0 0 0 1px rgb(255 255 255 / 28%);
+}
+
+.car-card__art::before {
+  position: absolute;
+  inset: 0;
+  background:
+    repeating-linear-gradient(0deg, transparent 0 2.2rem, rgb(255 255 255 / 4%) 2.25rem 2.3rem),
+    radial-gradient(ellipse at 48% 75%, rgb(241 199 91 / 15%), transparent 42%);
+  content: "";
+}
+
+.toy-car__body--blue {
+  background: linear-gradient(160deg, #85b2b9, #4c8192 48%, #254c5b);
+}
+
+.toy-car__body--yellow {
+  background: linear-gradient(160deg, #ffe08a, #e6b744 50%, #92702e);
+}
+
+.customizer-preview__car::before {
+  position: absolute;
+  inset: auto -8% -45%;
+  height: 70%;
+  border-radius: 50%;
+  background: #88928b;
+  content: "";
+}
+
+.customizer-preview__car {
+  background: radial-gradient(ellipse at 48% 54%, #e8dfbe 0 8%, transparent 43%), linear-gradient(145deg, #d9d8cd, #a8b3aa);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

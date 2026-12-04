@@ -1,0 +1,16 @@
+@theme {
+  --color-ink: #111c23;
+  --color-ink-soft: #1d2c33;
+  --color-ink-deep: #17262c;
+  --color-paper: #e8e7df;
+  --color-paper-muted: #c5c9c2;
+  --color-sun: #f1c75b;
+  --color-race: #e9533d;
+  --color-blue: #4c8192;
+  --color-line-light: rgb(17 28 35 / 18%);
+  --color-line-dark: rgb(232 231 223 / 18%);
+  --font-display: "Trebuchet MS", "Arial Narrow", sans-serif;
+  --font-body: Arial, Helvetica, sans-serif;
+  --breakpoint-mobile: 40.0625rem;
+  --breakpoint-tablet: 56.3125rem;
+}
