@@ -5,5 +5,5 @@ type MobileAppDistribution = {
 
 export const mobileApp: MobileAppDistribution = {
   qrImageSrc: `${import.meta.env.BASE_URL}images/mobile-qr.png`,
-  apkDownloadUrl: 'https://expo.dev/accounts/santica17s-team/projects/aventura-sobre-ruedas/builds/f68ed8d3-2758-4d84-a287-218e556ad447',
+  apkDownloadUrl: 'https://github.com/Juan17-santa/Aventura-sobre-ruedas-Mobile/releases/latest/download/aventuras-sobre-ruedas.apk',
 }
