@@ -43,7 +43,7 @@ export function MobileAppDialog({
         </a>
 
         <p className="text-center text-xs text-paper-muted">
-          Android · Versión 1.0.0 · Sin conexión a internet
+          Android · Gratuita · Juega sin conexión
         </p>
       </div>
     </Modal>
